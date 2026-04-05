@@ -1,0 +1,17 @@
+{
+  "command.otpp.spawn.success": "Teleported to your personal spawn point (%s, %s, %s)",
+  "command.otpp.spawn.fail": "Failed to teleport to your personal spawn point.",
+  "command.otpp.spawn.dimension_unavailable": "The dimension of your spawn point is currently unavailable.",
+
+  "command.otpp.worldspawn.success": "Teleported to the world spawn (%s, %s, %s)",
+  "command.otpp.worldspawn.fail": "Failed to teleport to the world spawn.",
+  "command.otpp.worldspawn.fallback": "You do not have a personal spawn point set. Teleported to the world spawn (%s, %s, %s)",
+
+  "command.otpp.back.success": "Teleported to your last death location (%s, %s, %s)",
+  "command.otpp.back.fail": "Failed to teleport to your last death location.",
+  "command.otpp.back.no_death": "You do not have a recorded death location yet.",
+  "command.otpp.back.dimension_unavailable": "The dimension of your last death location is currently unavailable.",
+
+  "command.otpp.player.success": "Teleported to player %s.",
+  "command.otpp.player.fail": "Failed to teleport to the target player."
+}

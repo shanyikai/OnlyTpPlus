@@ -1,0 +1,17 @@
+{
+  "command.otpp.spawn.success": "已传送到你的出生点 (%s, %s, %s)。",
+  "command.otpp.spawn.fail": "无法传送到你的出生点。",
+  "command.otpp.spawn.dimension_unavailable": "出生点所在维度当前不可用。",
+
+  "command.otpp.worldspawn.success": "已传送到世界出生点 (%s, %s, %s)",
+  "command.otpp.worldspawn.fail": "无法传送到世界出生点。",
+  "command.otpp.worldspawn.fallback": "你没有设置个人出生点，已传送到世界出生点 (%s, %s, %s)",
+
+  "command.otpp.back.success": "已传送到上一次死亡地点 (%s, %s, %s)",
+  "command.otpp.back.fail": "无法传送到上一次死亡地点。",
+  "command.otpp.back.no_death": "你还没有死亡记录。",
+  "command.otpp.back.dimension_unavailable": "上一次死亡地点所在维度当前不可用。",
+
+  "command.otpp.player.success": "已传送到玩家 %s。",
+  "command.otpp.player.fail": "无法传送到目标玩家。"
+}
